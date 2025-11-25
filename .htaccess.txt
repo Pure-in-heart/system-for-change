@@ -1,0 +1,14 @@
+# Restrict access to admin area
+AuthType Basic
+AuthName "Admin Area"
+AuthUserFile /path/to/.htpasswd
+Require valid-user
+
+# Or use IP restriction (uncomment and adjust IP)
+# Order deny,allow
+# Deny from all
+# Allow from 192.168.1.100
+
+# For development, you can comment out the above and use:
+Order allow,deny
+Allow from all
